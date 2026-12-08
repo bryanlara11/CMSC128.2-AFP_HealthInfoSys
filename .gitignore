@@ -23,3 +23,6 @@ dist-ssr
 *.sln
 *.sw?
 CREDENTIALS.txt
+
+# Documentation exports
+DB Write up.pdf
